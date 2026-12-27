@@ -15,11 +15,11 @@
 
 <img align="right" src="./assets/terminal.svg" width="52%" alt="whoami terminal"/>
 
-I'm a **DevOps & Platform Engineer** at **Al Ahly Momkn**, a fintech e-payments company in Cairo. I run **production Kubernetes in a fully on-premises, air-gapped, PCI-DSS environment**, where there's no cloud and no managed services, so everything has to be built and kept running in-house.
+I'm a **DevOps & Platform Engineer** based in Cairo. I build and run **production Kubernetes platforms**, with GitOps delivery, reliable CI/CD and observability built in from day one.
 
 - 🧭 **Path:** Senior DevOps → **Platform Engineer** → DevOps Architect
 - 🏗️ **Focus:** internal platforms, GitOps, observability, and developer self-service
-- 🔐 **Comfort zone:** regulated environments, audits, SSO, and least-privilege RBAC
+- 🔐 **Comfort zone:** secure-by-default setups, SSO, and least-privilege RBAC
 - 🗣️ **Languages:** Arabic (native) · English (professional)
 - 📚 **Background:** B.Sc. Computers & Information Sciences, Mansoura University · ITI Data Engineering track
 
@@ -31,11 +31,11 @@ I'm a **DevOps & Platform Engineer** at **Al Ahly Momkn**, a fintech e-payments 
 
 | | What I built | Impact |
 |---|---|---|
-| 📡 | **Hub-and-spoke observability platform** built on OpenTelemetry (gateway + collectors + agents) across multiple RKE2 clusters, feeding Prometheus and Grafana | Metrics payload **19 MB → 3.9 MB** (−80%), active series **~20k → ~5.7k**, scrape spikes **90 s → ~1 s**, no failed scrapes |
-| 🔁 | **GitOps delivery** with ArgoCD (app-of-apps, ApplicationSets, RBAC) and Helm across the dev → test → UAT → staging → prod path | Repeatable, auditable deployments for multi-environment fintech services |
-| 🔐 | **SSO & identity** with Keycloak (OIDC) for platform tools, plus a Kerberos/LDAP database auth migration for services on Kubernetes | Centralised login for audit compliance and moved services to directory-based DB auth |
-| ☸️ | **Cluster operations** for RKE2 and kubeadm (node joins, apiserver/etcd recovery, CSI storage, CoreDNS, HAProxy control-plane LB) | Production incidents resolved, with SOPs and structured post-incident reports |
-| 🛠️ | **CI/CD hardening** for GitLab runners, Jenkins pipelines, and Nexus registries for air-gapped image supply | Recovered build servers and added automated cleanup to prevent repeats |
+| 📡 | **Hub-and-spoke observability platform** built on OpenTelemetry (gateway + collectors + agents) across multiple Kubernetes clusters, feeding Prometheus and Grafana | Metrics payload **19 MB → 3.9 MB** (−80%), active series **~20k → ~5.7k**, scrape spikes **90 s → ~1 s**, no failed scrapes |
+| 🔁 | **GitOps delivery** with ArgoCD (app-of-apps, ApplicationSets, RBAC) and Helm across a multi-environment promotion path | Repeatable, auditable deployments for microservices |
+| 🔐 | **SSO & access management** with OIDC for platform tools, least-privilege RBAC and secrets management | Centralised, auditable access to the platform |
+| ☸️ | **Cluster operations** for RKE2 and kubeadm (node lifecycle, control-plane/etcd recovery, CSI storage, cluster DNS, ingress) | Production incidents resolved, with SOPs and structured post-incident reports |
+| 🛠️ | **CI/CD pipelines** with GitLab CI and Jenkins, runner management and container registries | Faster, self-healing builds with automated cleanup |
 
 <img src="./assets/pipeline.svg" width="100%" alt="Commit → Build → Test → Scan → Deploy → Observe"/>
 
@@ -64,12 +64,8 @@ I'm a **DevOps & Platform Engineer** at **Al Ahly Momkn**, a fintech e-payments 
 <img src="https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white"/>
 <img src="https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat-square&logo=opentelemetry&logoColor=white"/>
 <img src="https://img.shields.io/badge/Istio-466BB0?style=flat-square&logo=istio&logoColor=white"/>
-<img src="https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vault-FFEC6E?style=flat-square&logo=vault&logoColor=black"/>
-<img src="https://img.shields.io/badge/Nexus-1B1C30?style=flat-square&logo=sonatype&logoColor=white"/>
 <img src="https://img.shields.io/badge/Kong-003459?style=flat-square&logo=kong&logoColor=white"/>
-<img src="https://img.shields.io/badge/HAProxy-106DA9?style=flat-square&logoColor=white"/>
-<img src="https://img.shields.io/badge/PCI--DSS-0f766e?style=flat-square"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
 </p>
 
 <img src="./assets/divider.svg" width="100%"/>
@@ -78,10 +74,10 @@ I'm a **DevOps & Platform Engineer** at **Al Ahly Momkn**, a fintech e-payments 
 
 ```yaml
 working_on:
-  - Rolling out the observability platform to every cluster (spoke onboarding)
+  - Scaling a hub-and-spoke observability platform across clusters
   - Traces via OpenTelemetry + Istio service mesh
   - Platform-engineering patterns: golden paths & self-service for dev teams
-learning_2027:   # on-prem foundations first, cloud after
+learning_2027:
   - RHCSA
   - CKA — Certified Kubernetes Administrator
   - GitLab CI/CD in depth
