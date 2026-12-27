@@ -19,7 +19,7 @@ I'm a **DevOps & Platform Engineer** based in Cairo. I build and run **productio
 
 - 🧭 **Path:** Senior DevOps → **Platform Engineer** → DevOps Architect
 - 🏗️ **Focus:** internal platforms, GitOps, observability, and developer self-service
-- 🔐 **Comfort zone:** secure-by-default setups, SSO, and least-privilege RBAC
+- 🔐 **Comfort zone:** secure-by-default setups, PCI-DSS controls, SSO, and least-privilege RBAC
 - 🗣️ **Languages:** Arabic (native) · English (professional)
 - 📚 **Background:** B.Sc. Computers & Information Sciences, Mansoura University · ITI Data Engineering track
 
@@ -66,6 +66,7 @@ I'm a **DevOps & Platform Engineer** based in Cairo. I build and run **productio
 <img src="https://img.shields.io/badge/Istio-466BB0?style=flat-square&logo=istio&logoColor=white"/>
 <img src="https://img.shields.io/badge/Kong-003459?style=flat-square&logo=kong&logoColor=white"/>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/PCI--DSS-0f766e?style=flat-square"/>
 </p>
 
 <img src="./assets/divider.svg" width="100%"/>
